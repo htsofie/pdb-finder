@@ -1,0 +1,2 @@
+# Third-party deps for pdb_finder.py (Python 3.9+ recommended for built-in generics)
+requests>=2.28.0,<3
